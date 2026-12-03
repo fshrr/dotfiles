@@ -13,6 +13,7 @@ Required + these:
 ## Profile: mac
 Everything in `server`, plus macOS-only:
 - `ghostty`, `skhd`
+- `font-jetbrains-mono-nerd-font` (Homebrew cask): terminal font with the icons LazyVim uses
 - Homebrew (for installing the above)
 
 ## Language ecosystems (install à la carte, any OS)
