@@ -1,5 +1,7 @@
 # Dependencies
 
+On macOS, `brew bundle` in the repo root installs everything the `mac` profile needs from the `Brewfile`. Keep the two in sync.
+
 ## Required (all profiles)
 - `zsh`, `stow`, `git`
 
@@ -12,7 +14,7 @@ Required + these:
 
 ## Profile: mac
 Everything in `server`, plus macOS-only:
-- `ghostty`, `skhd`
+- `ghostty`, `skhd`, `aerospace`, `zed`, `karabiner-elements`
 - `font-jetbrains-mono-nerd-font` (Homebrew cask): terminal font with the icons LazyVim uses
 - Homebrew (for installing the above)
 

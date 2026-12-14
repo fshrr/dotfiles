@@ -13,7 +13,7 @@ This is a cross-platform (macOS + Linux) dotfiles repository managed with [GNU S
 - `server` — zsh git nvim tmux oh-my-posh
 - `minimal` — zsh git
 
-See `DEPENDENCIES.md` for system tools each profile expects.
+See `DEPENDENCIES.md` for system tools each profile expects. On macOS, `brew bundle` installs the `mac` profile's tools from the root `Brewfile`; keep it in sync with `DEPENDENCIES.md`.
 
 ## Stow Usage
 
